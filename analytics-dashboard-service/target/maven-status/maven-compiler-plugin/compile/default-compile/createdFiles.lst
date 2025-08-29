@@ -1,0 +1,14 @@
+com\inventory\management\analyticsdashboard\model\DashboardWidget$DashboardWidgetBuilder.class
+com\inventory\management\analyticsdashboard\model\DashboardWidget$WidgetType.class
+com\inventory\management\analyticsdashboard\model\DashboardWidget.class
+com\inventory\management\analyticsdashboard\model\AnalyticsMetrics$TrendDirection.class
+com\inventory\management\analyticsdashboard\model\AnalyticsMetrics$MetricCategory.class
+com\inventory\management\analyticsdashboard\model\AnalyticsMetrics$MetricStatus.class
+com\inventory\management\analyticsdashboard\model\DashboardWidget$ChartType.class
+com\inventory\management\analyticsdashboard\AnalyticsDashboardApplication.class
+com\inventory\management\analyticsdashboard\model\Dashboard$DashboardType.class
+com\inventory\management\analyticsdashboard\model\Dashboard.class
+com\inventory\management\analyticsdashboard\model\AnalyticsMetrics.class
+com\inventory\management\analyticsdashboard\model\AnalyticsMetrics$AnalyticsMetricsBuilder.class
+com\inventory\management\analyticsdashboard\model\AnalyticsMetrics$MetricType.class
+com\inventory\management\analyticsdashboard\model\Dashboard$DashboardBuilder.class

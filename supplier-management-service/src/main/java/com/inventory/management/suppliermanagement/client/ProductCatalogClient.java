@@ -1,6 +1,6 @@
 package com.inventory.management.suppliermanagement.client;
 
-import com.inventory.management.productcatalog.dto.ProductDto;
+import com.inventory.management.suppliermanagement.dto.ProductDto;
 import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;

@@ -85,7 +85,7 @@ public class ReorderRule {
 
     @DecimalMin(value = "0.0", inclusive = true, message = "Service level cannot be negative")
     @DecimalMax(value = "1.0", inclusive = true, message = "Service level cannot exceed 1.0")
-    @Column(name = "service_level_target", precision = 3, scale = 2)
+    @Column(name = "service_level_target")
     @Builder.Default
     private BigDecimal serviceLevelTarget = BigDecimal.valueOf(0.95);
 
@@ -99,7 +99,7 @@ public class ReorderRule {
     private Boolean autoApprove = false;
 
     @DecimalMin(value = "0.0", inclusive = true, message = "Auto approve threshold cannot be negative")
-    @Column(name = "auto_approve_threshold", precision = 10, scale = 2)
+    @Column(name = "auto_approve_threshold")
     private BigDecimal autoApproveThreshold;
 
     @Builder.Default

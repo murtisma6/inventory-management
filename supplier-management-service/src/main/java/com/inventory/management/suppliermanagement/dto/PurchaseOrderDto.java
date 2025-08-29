@@ -122,7 +122,7 @@ public class PurchaseOrderDto {
         private String createdBy;
 
         @NotEmpty(message = "Order items are required")
-        private List<CreatePurchaseOrderItemDto> orderItems;
+        private List<PurchaseOrderItemDto.CreatePurchaseOrderItemDto> orderItems;
     }
 
     /**
@@ -151,7 +151,7 @@ public class PurchaseOrderDto {
         @Size(max = 1000, message = "Notes cannot exceed 1000 characters")
         private String notes;
 
-        private List<UpdatePurchaseOrderItemDto> orderItems;
+        private List<PurchaseOrderItemDto.UpdatePurchaseOrderItemDto> orderItems;
     }
 
     /**
@@ -191,7 +191,7 @@ public class PurchaseOrderDto {
         private String receivingNotes;
 
         @NotEmpty(message = "Received items are required")
-        private List<ReceivePurchaseOrderItemDto> receivedItems;
+        private List<PurchaseOrderItemDto.ReceivePurchaseOrderItemDto> receivedItems;
     }
 
     /**

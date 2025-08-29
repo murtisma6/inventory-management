@@ -1,0 +1,13 @@
+com\inventory\management\orderfulfillment\model\Order.class
+com\inventory\management\orderfulfillment\model\ShippingAddress$ShippingAddressBuilder.class
+com\inventory\management\orderfulfillment\model\OrderItem$OrderItemBuilder.class
+com\inventory\management\orderfulfillment\OrderFulfillmentApplication.class
+com\inventory\management\orderfulfillment\model\Order$OrderBuilder.class
+com\inventory\management\orderfulfillment\model\OrderStatusHistory$OrderStatusHistoryBuilder.class
+com\inventory\management\orderfulfillment\model\OrderStatusHistory.class
+com\inventory\management\orderfulfillment\model\ShippingAddress.class
+com\inventory\management\orderfulfillment\model\OrderItem.class
+com\inventory\management\orderfulfillment\model\OrderItem$OrderItemStatus.class
+com\inventory\management\orderfulfillment\model\Order$OrderPriority.class
+com\inventory\management\orderfulfillment\model\Order$OrderStatus.class
+com\inventory\management\orderfulfillment\model\Order$PaymentStatus.class

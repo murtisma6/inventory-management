@@ -1,0 +1,12 @@
+com\inventory\management\automatedreordering\model\DemandForecast$ForecastType.class
+com\inventory\management\automatedreordering\AutomatedReorderingApplication.class
+com\inventory\management\automatedreordering\model\ReorderRule$CalculationMethod.class
+com\inventory\management\automatedreordering\model\ReorderRule$ReorderPriority.class
+com\inventory\management\automatedreordering\model\ReorderSuggestion$ReorderSuggestionBuilder.class
+com\inventory\management\automatedreordering\model\ReorderRule.class
+com\inventory\management\automatedreordering\model\DemandForecast.class
+com\inventory\management\automatedreordering\model\ReorderRule$1.class
+com\inventory\management\automatedreordering\model\ReorderSuggestion$SuggestionStatus.class
+com\inventory\management\automatedreordering\model\ReorderSuggestion.class
+com\inventory\management\automatedreordering\model\DemandForecast$DemandForecastBuilder.class
+com\inventory\management\automatedreordering\model\ReorderRule$ReorderRuleBuilder.class

@@ -208,6 +208,6 @@ public class Supplier {
      */
     public long getActivePurchaseOrdersCount() {
         return purchaseOrders != null ?
-            purchaseOrders.stream().filter(PurchaseOrder::isActive).count() : 0;
+            purchaseOrders.stream().filter(PurchaseOrder::getIsActive).count() : 0;
     }
 }

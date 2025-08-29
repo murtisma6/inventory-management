@@ -1,0 +1,17 @@
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\service\CategoryService.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\dto\CategoryDto.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\dto\ProductDto.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\service\ProductServiceImpl.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\exception\GlobalExceptionHandler.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\model\Product.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\controller\CategoryController.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\controller\ProductController.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\repository\CategoryRepository.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\repository\ProductRepository.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\service\ProductService.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\model\Category.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\ProductCatalogApplication.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\dto\ProductSummaryDto.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\exception\ResourceNotFoundException.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\service\CategoryServiceImpl.java
+C:\Murtuza-dDrive\Development\kilocode\product-catalog-service\src\main\java\com\inventory\management\productcatalog\exception\ResourceConflictException.java

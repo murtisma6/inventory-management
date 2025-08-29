@@ -58,29 +58,29 @@ public class DemandForecast {
     private LocalDate forecastPeriodEnd;
 
     @DecimalMin(value = "0.0", inclusive = true, message = "Historical demand cannot be negative")
-    @Column(name = "historical_demand", precision = 10, scale = 2)
+    @Column(name = "historical_demand")
     private Double historicalDemand;
 
     @DecimalMin(value = "0.0", inclusive = true, message = "Forecasted demand cannot be negative")
-    @Column(name = "forecasted_demand", precision = 10, scale = 2)
+    @Column(name = "forecasted_demand")
     private Double forecastedDemand;
 
     @DecimalMin(value = "0.0", inclusive = true, message = "Demand variance cannot be negative")
-    @Column(name = "demand_variance", precision = 10, scale = 2)
+    @Column(name = "demand_variance")
     private Double demandVariance;
 
     @DecimalMin(value = "0.0", inclusive = true, message = "Standard deviation cannot be negative")
-    @Column(name = "standard_deviation", precision = 10, scale = 2)
+    @Column(name = "standard_deviation")
     private Double standardDeviation;
 
     @DecimalMin(value = "0.0", inclusive = true, message = "Confidence level cannot be negative")
     @DecimalMax(value = "1.0", inclusive = true, message = "Confidence level cannot exceed 1.0")
-    @Column(name = "confidence_level", precision = 3, scale = 2)
+    @Column(name = "confidence_level")
     @Builder.Default
     private Double confidenceLevel = 0.95;
 
     @DecimalMin(value = "0.0", inclusive = true, message = "Seasonal factor cannot be negative")
-    @Column(name = "seasonal_factor", precision = 5, scale = 3)
+    @Column(name = "seasonal_factor")
     @Builder.Default
     private Double seasonalFactor = 1.0;
 

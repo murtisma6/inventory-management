@@ -1,6 +1,6 @@
 package com.inventory.management.suppliermanagement.client;
 
-import com.inventory.management.productcatalog.dto.ProductDto;
+import com.inventory.management.suppliermanagement.dto.ProductDto;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
 

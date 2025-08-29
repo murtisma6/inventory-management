@@ -111,7 +111,7 @@ public class Location {
             return 0.0;
         }
         return stockLevels.stream()
-            .mapToDouble(StockLevel::getTotalValue)
+            .mapToDouble(stockLevel -> stockLevel.getTotalValue().doubleValue())
             .sum();
     }
 

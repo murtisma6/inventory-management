@@ -61,10 +61,10 @@ public class ReorderSuggestion {
 
     @DecimalMin(value = "0.0", inclusive = false, message = "Unit cost must be positive")
     @Digits(integer = 10, fraction = 2, message = "Unit cost must have at most 10 integer digits and 2 decimal places")
-    @Column(name = "unit_cost", precision = 10, scale = 2, nullable = false)
+    @Column(name = "unit_cost", nullable = false)
     private BigDecimal unitCost;
 
-    @Column(name = "total_cost", precision = 12, scale = 2)
+    @Column(name = "total_cost")
     private BigDecimal totalCost;
 
     @Enumerated(EnumType.STRING)

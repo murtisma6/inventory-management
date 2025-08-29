@@ -285,7 +285,7 @@ public class Order {
      */
     public boolean isFullyFulfilled() {
         return orderItems.stream()
-            .allMatch(OrderItem::isFulfilled);
+            .allMatch(OrderItem::isFullyFulfilled);
     }
 
     /**
@@ -297,7 +297,7 @@ public class Order {
         }
 
         long fulfilledItems = orderItems.stream()
-            .filter(OrderItem::isFulfilled)
+            .filter(OrderItem::isFullyFulfilled)
             .count();
 
         return (double) fulfilledItems / orderItems.size() * 100.0;

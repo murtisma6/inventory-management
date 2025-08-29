@@ -69,7 +69,7 @@ public class GlobalExceptionHandler {
             errors.put(fieldName, errorMessage);
         });
 
-        ValidationErrorResponse errorResponse = ValidationErrorResponse.builder()
+        ValidationErrorResponse errorResponse = ValidationErrorResponse.createBuilder()
             .timestamp(LocalDateTime.now())
             .status(HttpStatus.BAD_REQUEST.value())
             .error(HttpStatus.BAD_REQUEST.getReasonPhrase())
@@ -194,30 +194,47 @@ public class GlobalExceptionHandler {
             this.validationErrors = validationErrors;
         }
 
-        public static ValidationBuilder builder() {
+        public static ValidationBuilder createBuilder() {
             return new ValidationBuilder();
         }
 
         public Map<String, String> getValidationErrors() { return validationErrors; }
         public void setValidationErrors(Map<String, String> validationErrors) { this.validationErrors = validationErrors; }
 
-        public static class ValidationBuilder extends ErrorResponse.Builder {
+        public static class ValidationBuilder {
+            private LocalDateTime timestamp;
+            private int status;
+            private String error;
+            private String message;
             private Map<String, String> validationErrors;
+
+            public ValidationBuilder timestamp(LocalDateTime timestamp) {
+                this.timestamp = timestamp;
+                return this;
+            }
+
+            public ValidationBuilder status(int status) {
+                this.status = status;
+                return this;
+            }
+
+            public ValidationBuilder error(String error) {
+                this.error = error;
+                return this;
+            }
+
+            public ValidationBuilder message(String message) {
+                this.message = message;
+                return this;
+            }
 
             public ValidationBuilder validationErrors(Map<String, String> validationErrors) {
                 this.validationErrors = validationErrors;
                 return this;
             }
 
-            @Override
             public ValidationErrorResponse build() {
-                return new ValidationErrorResponse(
-                    super.timestamp,
-                    super.status,
-                    super.error,
-                    super.message,
-                    validationErrors
-                );
+                return new ValidationErrorResponse(timestamp, status, error, message, validationErrors);
             }
         }
     }
